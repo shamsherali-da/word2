@@ -1,0 +1,49 @@
+
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":183,"file":"water-sports-04.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":185,"file":"winter-sports-01.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":186,"file":"winter-sports-02.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":187,"file":"winter-sports-03.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":188,"file":"winter-sports-04.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":190,"file":"camp-1.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":190,"file":"camp-1.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":191,"file":"camp-2.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":192,"file":"camp-3.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":191,"file":"camp-2.jpg"}
+[05:22:36 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":193,"file":"camp-4.jpg"}
+[05:22:37 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":20}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":193,"file":"camp-4.jpg"}
+[05:22:37 UTC] [INFO] Processing CE image batch | Context: {"batch_size":10,"offset":20}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":195,"file":"services-bg.jpg"}
+[05:22:37 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":37,"offset":10,"chunk_size":10}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":198,"file":"winter-sport.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":182,"file":"water-sports-03.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":216,"file":"project-background.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":183,"file":"water-sports-04.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":185,"file":"winter-sports-01.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":186,"file":"winter-sports-02.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":187,"file":"winter-sports-03.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":188,"file":"winter-sports-04.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":190,"file":"camp-1.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":191,"file":"camp-2.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":424,"file":"hiking-v1.jpg"}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":193,"file":"camp-4.jpg"}
+[05:22:37 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":10,"errors":0,"new_offset":30}
+[05:22:37 UTC] [INFO] Starting CE image metadata processing | Context: {"total_attachments":37,"offset":20,"chunk_size":10}
+[05:22:37 UTC] [INFO] Processing CE image batch | Context: {"batch_size":7,"offset":30}}
+[05:22:37 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":195,"file":"services-bg.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":429,"file":"section-bg-img.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":198,"file":"winter-sport.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":447,"file":"outdoor-adventure-yoast-seo.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":228,"file":"image-1.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":523,"file":"outdoor-image-01.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":237,"file":"hero-bg.jpg"}
+[05:22:38 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":527,"file":"outdoor-image-02.jpg"}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":419,"file":"logo@2x.png"}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":535,"file":"outdoor-image-04.jpg"}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":421,"file":"white-logo@2x.png"}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":539,"file":"outdoor-image-03.jpg"}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":422,"file":"white-logo.png"}
+[05:22:39 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":7,"errors":0,"new_offset":40}
+[05:22:39 UTC] [INFO] Generating attachment metadata | Context: {"attachment_id":424,"file":"hiking-v1.jpg"}
+[05:22:39 UTC] [INFO] Processing CE image batch | Context: {"batch_size":0,"offset":40}
+[05:22:40 UTC] [SUCCESS] CE image batch processing completed | Context: {"successful":0,"errors":0,"new_offset":50}

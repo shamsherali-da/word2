@@ -1,0 +1,282 @@
+
+[15:39:03 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[15:39:06 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"}
+[18:24:24 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[18:24:24 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"}
+[18:25:23 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=2b3387c290"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=1e959b5185"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=7a0e59f09e"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=61a1c6b7b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=2b3387c290"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[18:25:59 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[18:26:00 UTC] [INFO] Started Import Process
+[18:26:00 UTC] [INFO] # System Details: 
+[18:26:00 UTC] [INFO] Debug Mode 		: Disabled
+[18:26:00 UTC] [INFO] Operating System 	: WINNT
+[18:26:00 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30
+[18:26:00 UTC] [INFO] MySQL version 		: 10.4.32
+[18:26:00 UTC] [INFO] XML Reader 		: Yes
+[18:26:00 UTC] [INFO] PHP Version 		: 8.0.30
+[18:26:00 UTC] [INFO] PHP Max Input Vars 	: 1000
+[18:26:00 UTC] [INFO] PHP Max Post Size 	: 40M
+[18:26:01 UTC] [INFO] PHP Extension GD 	: No
+[18:26:01 UTC] [INFO] PHP Max Execution Time 	: 120
+[18:26:01 UTC] [INFO] Max Upload Size 	: 40 MB
+[18:26:01 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[18:26:01 UTC] [INFO] Timezone 		: 0
+[18:26:01 UTC] [INFO] 
+-----
+
+[18:26:01 UTC] [INFO] Importing Started! - 18:26:01 UTC
+[18:26:01 UTC] [INFO] ---
+
+[18:26:01 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[18:26:01 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[18:26:01 UTC] [INFO] ---
+
+[18:26:01 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[18:26:06 UTC] [INFO] Checking if plugin directory clearing is needed
+[18:26:47 UTC] [INFO] Image subsizes deferral enabled for import
+[18:27:45 UTC] [INFO] Image subsizes deferral enabled for import
+[18:27:48 UTC] [INFO] Checking if plugin directory clearing is needed
+[18:27:48 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[18:27:48 UTC] [INFO] Plugin install clear directory options returned
+[18:27:52 UTC] [INFO] Image subsizes deferral enabled for import
+[18:27:56 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[18:28:14 UTC] [INFO] Image subsizes deferral enabled for import
+[18:28:51 UTC] [INFO] Image subsizes deferral enabled for import
+[18:29:42 UTC] [INFO] Image subsizes deferral enabled for import
+[18:29:55 UTC] [INFO] Image subsizes deferral enabled for import
+[18:29:56 UTC] [INFO] Image subsizes deferral enabled for import
+[18:29:59 UTC] [INFO] Checking if plugin directory clearing is needed
+[18:29:59 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[18:29:59 UTC] [INFO] Plugin install clear directory options returned
+[18:30:41 UTC] [INFO] Image subsizes deferral enabled for import
+[18:30:43 UTC] [INFO] Checking if plugin directory clearing is needed
+[18:30:43 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[18:30:43 UTC] [INFO] Plugin install clear directory options returned
+[18:30:46 UTC] [INFO] Image subsizes deferral enabled for import
+[18:30:46 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[18:31:21 UTC] [INFO] Image subsizes deferral enabled for import
+[18:31:21 UTC] [INFO] Image subsizes deferral enabled for import
+[18:31:24 UTC] [INFO] Checking if plugin directory clearing is needed
+[18:31:25 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[18:31:25 UTC] [INFO] Plugin install clear directory options returned
+[18:31:32 UTC] [INFO] Image subsizes deferral enabled for import
+[18:31:32 UTC] [INFO] Image subsizes deferral enabled for import
+[18:31:34 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[18:31:34 UTC] [INFO] Started Import Process
+[18:31:34 UTC] [INFO] # System Details: 
+[18:31:35 UTC] [INFO] Debug Mode 		: Disabled
+[18:31:35 UTC] [INFO] Operating System 	: WINNT
+[18:31:35 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30
+[18:31:35 UTC] [INFO] MySQL version 		: 10.4.32
+[18:31:36 UTC] [INFO] XML Reader 		: Yes
+[18:31:36 UTC] [INFO] PHP Version 		: 8.0.30
+[18:31:36 UTC] [INFO] PHP Max Input Vars 	: 1000
+[18:31:36 UTC] [INFO] PHP Max Post Size 	: 40M
+[18:31:37 UTC] [INFO] PHP Extension GD 	: No
+[18:31:38 UTC] [INFO] PHP Max Execution Time 	: 120
+[18:31:38 UTC] [INFO] Max Upload Size 	: 40 MB
+[18:31:38 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[18:31:38 UTC] [INFO] Timezone 		: 0
+[18:31:39 UTC] [INFO] 
+-----
+
+[18:31:39 UTC] [INFO] Importing Started! - 18:31:39 UTC
+[18:31:40 UTC] [INFO] ---
+
+[18:31:41 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[18:31:41 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[18:31:41 UTC] [INFO] ---
+
+[18:31:42 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[18:31:47 UTC] [INFO] Image subsizes deferral enabled for import
+[18:31:50 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/plugins.php?action=activate&plugin=sureforms%2Fsureforms.php&_wpnonce=ed610eef14"}],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=2b3387c290"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"}],"inactive":[{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/word2\/wp-admin\/plugins.php?action=activate&plugin=sureforms%2Fsureforms.php&_wpnonce=ed610eef14"}],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=ba85330f8c"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=2b3387c290"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[18:31:57 UTC] [INFO] Image subsizes deferral enabled for import
+[18:32:00 UTC] [INFO] Image subsizes deferral enabled for import
+[18:32:01 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[18:32:11 UTC] [INFO] Image subsizes deferral enabled for import
+[04:33:22 UTC] [INFO] Image subsizes deferral enabled for import
+[04:33:29 UTC] [INFO] Image subsizes deferral enabled for import
+[04:33:51 UTC] [INFO] Image subsizes deferral enabled for import
+[04:34:51 UTC] [INFO] Image subsizes deferral enabled for import
+[04:35:15 UTC] [INFO] Image subsizes deferral enabled for import
+[04:35:19 UTC] [INFO] Image subsizes deferral enabled for import
+[04:36:04 UTC] [INFO] Image subsizes deferral enabled for import
+[04:36:12 UTC] [INFO] Image subsizes deferral enabled for import
+[04:36:15 UTC] [INFO] Image subsizes deferral enabled for import
+[04:36:23 UTC] [INFO] Image subsizes deferral enabled for import
+[04:36:33 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:17 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:35 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:38 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:47 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:52 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:52 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:53 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:56 UTC] [INFO] Image subsizes deferral enabled for import
+[04:37:56 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:03 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:07 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:08 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=06f3112a39"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=06f3112a39"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[04:38:11 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:12 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:14 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:14 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads"}
+[04:38:18 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:19 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:22 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:37 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:45 UTC] [INFO] Image subsizes deferral enabled for import
+[04:38:46 UTC] [SUCCESS] {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/plugins.php?action=activate&plugin=surerank%2Fsurerank.php&_wpnonce=738aa4f251"}],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=06f3112a39"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms"}],"inactive":[{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost\/word2\/wp-admin\/plugins.php?action=activate&plugin=surerank%2Fsurerank.php&_wpnonce=738aa4f251"}],"notinstalled":[{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/word2\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=06f3112a39"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[04:39:04 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:06 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[04:39:06 UTC] [INFO] Started Import Process
+[04:39:06 UTC] [INFO] # System Details: 
+[04:39:06 UTC] [INFO] Debug Mode 		: Disabled
+[04:39:06 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:06 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:06 UTC] [INFO] Operating System 	: WINNT
+[04:39:07 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30
+[04:39:07 UTC] [INFO] MySQL version 		: 10.4.32
+[04:39:07 UTC] [INFO] XML Reader 		: Yes
+[04:39:07 UTC] [INFO] PHP Version 		: 8.0.30
+[04:39:07 UTC] [INFO] PHP Max Input Vars 	: 1000
+[04:39:07 UTC] [INFO] PHP Max Post Size 	: 40M
+[04:39:07 UTC] [INFO] PHP Extension GD 	: No
+[04:39:08 UTC] [INFO] PHP Max Execution Time 	: 120
+[04:39:08 UTC] [INFO] Max Upload Size 	: 40 MB
+[04:39:08 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[04:39:08 UTC] [INFO] Timezone 		: 0
+[04:39:08 UTC] [INFO] 
+-----
+
+[04:39:08 UTC] [INFO] Importing Started! - 04:39:08 UTC
+[04:39:08 UTC] [INFO] ---
+
+[04:39:09 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[04:39:09 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[04:39:09 UTC] [INFO] ---
+
+[04:39:09 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[04:39:13 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[04:39:15 UTC] [INFO] Checking if plugin directory clearing is needed
+[04:39:15 UTC] [INFO] Plugin install clear directory enabled - Will clear destination directory
+[04:39:15 UTC] [INFO] Plugin install clear directory options returned
+[04:39:17 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:37 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:48 UTC] [INFO] Image subsizes deferral enabled for import
+[04:39:57 UTC] [INFO] Image subsizes deferral enabled for import
+[04:41:02 UTC] [INFO] Image subsizes deferral enabled for import
+[04:41:13 UTC] [INFO] Image subsizes deferral enabled for import
+[04:41:44 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:28 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:44 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:48 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:48 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:49 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:49 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:50 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[04:43:50 UTC] [INFO] Started Import Process
+[04:43:50 UTC] [INFO] # System Details: 
+[04:43:50 UTC] [INFO] Debug Mode 		: Disabled
+[04:43:50 UTC] [INFO] Operating System 	: WINNT
+[04:43:50 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30
+[04:43:50 UTC] [INFO] MySQL version 		: 10.4.32
+[04:43:50 UTC] [INFO] XML Reader 		: Yes
+[04:43:50 UTC] [INFO] PHP Version 		: 8.0.30
+[04:43:50 UTC] [INFO] PHP Max Input Vars 	: 1000
+[04:43:50 UTC] [INFO] PHP Max Post Size 	: 40M
+[04:43:50 UTC] [INFO] PHP Extension GD 	: No
+[04:43:50 UTC] [INFO] PHP Max Execution Time 	: 300
+[04:43:50 UTC] [INFO] Max Upload Size 	: 40 MB
+[04:43:50 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[04:43:50 UTC] [INFO] Timezone 		: 0
+[04:43:50 UTC] [INFO] 
+-----
+
+[04:43:50 UTC] [INFO] Importing Started! - 04:43:50 UTC
+[04:43:51 UTC] [INFO] ---
+
+[04:43:51 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[04:43:51 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[04:43:51 UTC] [INFO] ---
+
+[04:43:51 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[04:43:56 UTC] [INFO] Image subsizes deferral enabled for import
+[04:43:57 UTC] [INFO] ---
+
+[04:43:57 UTC] [INFO] Starting WP Forms import process
+[04:43:57 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","timeout_seconds":300}
+[04:43:59 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","file_size":1433,"uploaded_file":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads\/2026\/02\/wpforms.json"}
+[04:43:59 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/351/wpforms.json
+[04:43:59 UTC] [INFO] Checking if WPForms is already loaded
+[04:43:59 UTC] [ERROR] WPForms import failed: Plugin files not found. Please ensure WPForms is properly installed.
+[04:44:14 UTC] [INFO] Image subsizes deferral enabled for import
+[04:44:15 UTC] [INFO] ---
+
+[04:44:15 UTC] [INFO] Starting WP Forms import process
+[04:44:15 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","timeout_seconds":300}
+[04:44:16 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","file_size":1433,"uploaded_file":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads\/2026\/02\/wpforms-1.json"}
+[04:44:16 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/351/wpforms.json
+[04:44:16 UTC] [INFO] Checking if WPForms is already loaded
+[04:44:16 UTC] [ERROR] WPForms import failed: Plugin files not found. Please ensure WPForms is properly installed.
+[04:44:22 UTC] [INFO] Image subsizes deferral enabled for import
+[04:44:23 UTC] [INFO] Image subsizes deferral enabled for import
+[04:44:42 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:13 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:14 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:15 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:15 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[04:45:15 UTC] [INFO] Started Import Process
+[04:45:15 UTC] [INFO] # System Details: 
+[04:45:16 UTC] [INFO] Debug Mode 		: Disabled
+[04:45:16 UTC] [INFO] Operating System 	: WINNT
+[04:45:16 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30
+[04:45:16 UTC] [INFO] MySQL version 		: 10.4.32
+[04:45:16 UTC] [INFO] XML Reader 		: Yes
+[04:45:16 UTC] [INFO] PHP Version 		: 8.0.30
+[04:45:16 UTC] [INFO] PHP Max Input Vars 	: 1000
+[04:45:16 UTC] [INFO] PHP Max Post Size 	: 40M
+[04:45:16 UTC] [INFO] PHP Extension GD 	: No
+[04:45:17 UTC] [INFO] PHP Max Execution Time 	: 300
+[04:45:17 UTC] [INFO] Max Upload Size 	: 40 MB
+[04:45:17 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:17 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[04:45:17 UTC] [INFO] Timezone 		: 0
+[04:45:17 UTC] [INFO] 
+-----
+
+[04:45:17 UTC] [INFO] Importing Started! - 04:45:17 UTC
+[04:45:17 UTC] [INFO] ---
+
+[04:45:17 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[04:45:17 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[04:45:17 UTC] [INFO] ---
+
+[04:45:18 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[04:45:22 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:26 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:28 UTC] [INFO] ---
+
+[04:45:28 UTC] [INFO] Starting WP Forms import process
+[04:45:28 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","timeout_seconds":300}
+[04:45:29 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","file_size":1433,"uploaded_file":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads\/2026\/02\/wpforms-2.json"}
+[04:45:29 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/351/wpforms.json
+[04:45:29 UTC] [INFO] Checking if WPForms is already loaded
+[04:45:29 UTC] [ERROR] WPForms import failed: Plugin files not found. Please ensure WPForms is properly installed.
+[04:45:36 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:37 UTC] [INFO] ---
+
+[04:45:37 UTC] [INFO] Starting WP Forms import process
+[04:45:37 UTC] [INFO] info | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","timeout_seconds":300}
+[04:45:38 UTC] [INFO] success | Context: {"file_url":"https:\/\/websitedemos.net\/wp-content\/uploads\/astra-sites\/351\/wpforms.json","file_size":1433,"uploaded_file":"C:\\xampp\\htdocs\\word2\/wp-content\/uploads\/2026\/02\/wpforms-3.json"}
+[04:45:38 UTC] [SUCCESS] File downloaded successfully from: https://websitedemos.net/wp-content/uploads/astra-sites/351/wpforms.json
+[04:45:38 UTC] [INFO] Checking if WPForms is already loaded
+[04:45:38 UTC] [ERROR] WPForms import failed: Plugin files not found. Please ensure WPForms is properly installed.
+[04:45:45 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:45 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:45 UTC] [INFO] Image subsizes deferral enabled for import
+[04:45:49 UTC] [INFO] Import process completed. Cleaning up log file option.
